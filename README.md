@@ -14,4 +14,4 @@ HTML5, CSS3, JavaScript (no libraries)
 Open `index.html` in any browser. No installation needed.
 
 ## What I learned
-(Write 2 or 3 sentences in your own words, for example how button clicks are handled or why floating point numbers need rounding.)
+I learned how to make a calculator work using JavaScript buttons. I learned how the calculator stores numbers and operators to solve calculations. I also learned how to fix decimal number problems and handle errors like dividing by zero. In the future, I want to add keyboard support and proper operator precedence (so 2 + 3 × 4 gives 14).
